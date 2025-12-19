@@ -1,73 +1,129 @@
 # copilot-quick-link
 
-## Summary
+# Adaptive Link Card ACE (SPFx)
 
-Short summary on functionality and used technologies.
+A responsive **Adaptive Card Extension (ACE)** that displays an **icon and title on the top left**, with **Primary Text below**. Fully configurable via the Property Pane with **title**, **description**, **icon URL**, and **card size**. Supports **dynamic link behavior** based on device type (desktop vs. mobile).
 
-[picture of the solution in action, if possible]
-
-## Used SharePoint Framework Version
-
-![version](https://img.shields.io/badge/version-1.20.0-green.svg)
-
-## Applies to
-
-- [SharePoint Framework](https://aka.ms/spfx)
-- [Microsoft 365 tenant](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/set-up-your-developer-tenant)
-
-> Get your own free development tenant by subscribing to [Microsoft 365 developer program](http://aka.ms/o365devprogram)
-
-## Prerequisites
-
-> Any special pre-requisites?
-
-## Solution
-
-| Solution    | Author(s)                                               |
-| ----------- | ------------------------------------------------------- |
-| folder name | Author details (name, company, twitter alias with link) |
-
-## Version history
-
-| Version | Date             | Comments        |
-| ------- | ---------------- | --------------- |
-| 1.1     | March 10, 2021   | Update comment  |
-| 1.0     | January 29, 2021 | Initial release |
-
-## Disclaimer
-
-**THIS CODE IS PROVIDED _AS IS_ WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
+![Card View](src/adaptiveCardExtensions/copilotpoc/assets/Card.png)
 
 ---
 
-## Minimal Path to Awesome
+## ✨ Features
 
-- Clone this repository
-- Ensure that you are at the solution folder
-- in the command-line run:
-  - **npm install**
-  - **gulp serve**
+- **Responsive ACE design** — Works seamlessly across desktop and mobile.
+- **Header layout** — Icon and title on the top-left.
+- **Primary Text** — Displayed below the header.
+- **Dynamic link behavior** — Adjusts navigation based on device type.
+- **Fully configurable** — Title, description, icon URL, and card size.
+- **Theme-aware** — Adapts to SharePoint light/dark themes.
 
-> Include any additional steps as needed.
+---
 
-## Features
+## 🧰 Tech Stack
 
-Description of the extension that expands upon high-level summary above.
+- **SharePoint Framework (SPFx):** `1.21.x`
+- **Adaptive Card Extensions Base**: `@microsoft/sp-adaptive-card-extension-base`
+- **TypeScript:** `~5.3`
+- **Fluent UI** for styling
 
-This extension illustrates the following concepts:
+Example dependencies:
+```json
+{
+  "dependencies": {
+    "@microsoft/sp-core-library": "1.21.1",
+    "@microsoft/sp-property-pane": "1.21.1",
+    "@microsoft/sp-adaptive-card-extension-base": "1.21.1",
+    "tslib": "2.3.1"
+  },
+  "devDependencies": {
+    "@microsoft/sp-build-web": "1.21.1",
+    "@microsoft/eslint-config-spfx": "1.21.1",
+    "@microsoft/eslint-plugin-spfx": "1.21.1",
+    "@rushstack/eslint-config": "4.0.1",
+    "@types/webpack-env": "~1.15.2",
+    "ajv": "^6.12.5",
+    "eslint": "8.57.1",
+    "gulp": "4.0.2",
+    "typescript": "~5.3.3"
+  }
+}
+```
 
-- topic 1
-- topic 2
-- topic 3
+---
 
-> Notice that better pictures and documentation will increase the sample usage and the value you are providing for others. Thanks for your submissions advance.
+## ✅ Prerequisites
 
-> Share your web part with others through Microsoft 365 Patterns and Practices program to get visibility and exposure. More details on the community, open-source projects and other activities from http://aka.ms/m365pnp.
+- Node.js **18.x LTS** recommended for SPFx `1.21.x`
+- Gulp CLI installed globally
+- Office 365 tenant with App Catalog
 
-## References
+---
 
-- [Getting started with SharePoint Framework](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/set-up-your-developer-tenant)
-- [Building for Microsoft teams](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/build-for-teams-overview)
-- [Use Microsoft Graph in your solution](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/get-started/using-microsoft-graph-apis)
-- [Publish SharePoint Framework applications to the Marketplace](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/publish-to-marketplace-overview)
+## ⚙️ Property Pane Configuration
+
+- `title` — Card title
+- `description` — Primary text below the header
+- `iconUrl` — URL for the top-left icon
+- `cardSize` — `Medium` or `Large`
+- `dynamicLinkBehavior` — Adjusts navigation based on device type
+
+**Example (properties JSON)**
+```json
+{
+  "title": "Adaptive Link",
+  "description": "Quick access to resources",
+  "iconUrl": "https://contoso.com/icon.png",
+  "cardSize": "Large",
+  "dynamicLinkBehavior": true
+}
+```
+
+---
+
+## 🖼️ Screenshots
+
+### Card View
+![Card View](src/adaptiveCardExtensions/copilotpoc/assets/Card.png)
+
+### Properties Panel
+![Properties Panel](src/adaptiveCardExtensions/copilotpoc/assets/Properties_panel.png)
+
+---
+
+## 🚀 Getting Started
+
+```bash
+npm install
+gulp trust-dev-cert
+gulp serve
+```
+
+Open local or SharePoint workbench to test.
+
+---
+
+## 🏗️ Build & Deploy
+
+```bash
+gulp bundle --ship
+gulp package-solution --ship
+```
+
+Upload `.sppkg` to App Catalog and deploy.
+
+---
+
+## 🧪 Troubleshooting
+
+- **Dynamic link not working** — Verify device detection logic and ensure correct URLs for mobile/desktop.
+- **Icons not rendering** — Check `iconUrl` and ensure HTTPS.
+- **Theme issues** — Validate CSS variables and semantic slots.
+- **Node version errors** — Use Node 18 LTS for SPFx 1.21.x.
+
+---
+
+## 📄 License
+
+MIT License
+-marketplace-overview)
 - [Microsoft 365 Patterns and Practices](https://aka.ms/m365pnp) - Guidance, tooling, samples and open-source controls for your Microsoft 365 development
