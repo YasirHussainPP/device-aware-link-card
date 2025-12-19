@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "copilot-quick-link-client-side-solution",
+    "id": "f3b7a6e8-4e7a-450a-a36e-d3bfc093295d",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "copilot-quick-link description"
+      },
+      "longDescription": {
+        "default": "copilot-quick-link description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "copilot-quick-link Feature",
+        "description": "The feature that activates elements of the copilot-quick-link solution.",
+        "id": "a049f4c9-cbc3-4465-b168-4f4cba01ca00",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/copilot-quick-link.sppkg"
+  }
+}

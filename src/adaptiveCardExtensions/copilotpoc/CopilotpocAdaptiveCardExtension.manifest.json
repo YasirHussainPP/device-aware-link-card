@@ -1,0 +1,24 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/adaptive-card-extension-manifest.schema.json",
+  "id": "32d4483d-4196-410f-96d1-ce8fdbbcd96c",
+  "alias": "CopilotpocAdaptiveCardExtension",
+  "componentType": "AdaptiveCardExtension",
+
+  "version": "*",
+  "manifestVersion": 2,
+
+  "supportedHosts": ["Dashboard"],
+  "preconfiguredEntries": [{
+    "groupId": "bd067b1e-3ad5-4d5d-a5fe-505f07d7f59c", 
+    "group": { "default": "Dashboard" },
+    "title": { "default": "copilotpoc" },
+    "description": { "default": "copilotpoc description" },
+    "iconImageUrl": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-copilot.svg",
+    "properties": {
+      "title": "copilotpoc",
+      "mobileUrl": "google.com",
+      "desktopUrl": "https://teams.microsoft.com/l/app/b5abf2ae-c16b-4310-8f8a-d3bcdb52f162?source=app-bar-share-entrypoint"
+    },
+    "cardSize": "Large"
+  }]
+}

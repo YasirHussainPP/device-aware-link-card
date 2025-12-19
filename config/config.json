@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "copilotpoc-adaptive-card-extension": {
+      "components": [
+        {
+          "entrypoint": "./lib/adaptiveCardExtensions/copilotpoc/CopilotpocAdaptiveCardExtension.js",
+          "manifest": "./src/adaptiveCardExtensions/copilotpoc/CopilotpocAdaptiveCardExtension.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "CopilotpocAdaptiveCardExtensionStrings": "lib/adaptiveCardExtensions/copilotpoc/loc/{locale}.js"
+  }
+}

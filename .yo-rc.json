@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "25.0.0",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "copilot-quick-link",
+    "libraryId": "f3b7a6e8-4e7a-450a-a36e-d3bfc093295d",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "copilot-quick-link",
+    "solutionShortDescription": "copilot-quick-link description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "adaptiveCardExtension",
+    "aceTemplateType": "Generic"
+  }
+}
